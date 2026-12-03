@@ -3,47 +3,36 @@
 
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>The Baker's Shop | Freshly Baked with Love</title>
 
-    <meta name="description" content="Welcome to The Baker's Shop. Discover delicious cakes, cupcakes, cookies, pastries and freshly baked treats made with love.">
+    <meta name="description"
+        content="Discover delicious celebration cakes, cupcakes, cookies, pastries, brownies and donuts at The Baker's Shop.">
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+        href="style.css">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
-
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
 
-<!-- NAVIGATION BAR -->
+<!-- NAVIGATION -->
 
 <nav>
-
-    <div class="logo">
-
-        <img src="images/logo.png" alt="The Baker's Shop Logo" class="logo">
-
+    <a href="#home" class="logo">
+        <img src="photo/logo.jpeg" alt="The Baker's Shop Logo">
         <span>The Baker's Shop</span>
-
-    </div>
+    </a>
 
     <ul>
-
         <li><a href="#home">Home</a></li>
-
         <li><a href="#about">About Us</a></li>
-
         <li><a href="#products">Our Menu</a></li>
-
         <li><a href="#contact">Contact</a></li>
-
     </ul>
-
 </nav>
 
 
@@ -62,16 +51,15 @@
         </h1>
 
         <p>
-            Welcome to The Baker's Shop, your happy place for
-            delicious cakes, freshly baked cookies, fluffy
-            cupcakes and delightful pastries.
+            Welcome to The Baker's Shop, your happy place
+            for delicious cakes, freshly baked cookies,
+            fluffy cupcakes and delightful pastries.
 
-            Every treat is prepared with care to make your
-            everyday moments a little sweeter.
+            Every treat is prepared with care to make
+            your everyday moments a little sweeter.
         </p>
 
         <div class="hero-buttons">
-
             <a href="#products" class="btn">
                 Explore Our Menu
             </a>
@@ -79,7 +67,6 @@
             <a href="#custom-order" class="btn btn-outline">
                 Custom Orders
             </a>
-
         </div>
 
     </div>
@@ -87,20 +74,20 @@
 </section>
 
 
-<!-- ABOUT SECTION -->
+<!-- ABOUT US -->
 
 <section class="about" id="about">
 
     <h2>Our Story</h2>
 
     <p>
-        At The Baker's Shop, we believe that happiness can
-        be found in the simplest things, especially a
-        freshly baked treat.
+        At The Baker's Shop, we believe happiness can
+        be found in the simplest things, especially
+        a freshly baked treat.
 
-        From beautifully decorated celebration cakes to
-        homemade cookies and delicious pastries, we bring
-        sweetness and warmth to every occasion.
+        From beautifully decorated celebration cakes
+        to homemade cookies and delicious pastries,
+        we bring sweetness and warmth to every occasion.
 
         Our passion for baking inspires us to create
         delightful treats that turn ordinary moments
@@ -112,20 +99,27 @@
 </section>
 
 
-<!-- PRODUCTS SECTION -->
+<!-- COLLECTIONS -->
 
 <section class="products" id="products">
 
-    <h2>Our Delicious Collection</h2>
+    <div class="section-heading">
+        <span class="hero-tag">OUR SPECIALITIES</span>
+        <h2>Our Delicious Collection</h2>
+        <p>
+            Explore our delightful range of freshly baked
+            treats, prepared to make every moment sweeter.
+        </p>
+    </div>
 
     <div class="product-grid">
 
-
-        <!-- PRODUCT 1 -->
+        <!-- 1. CELEBRATION CAKES -->
 
         <div class="card">
-
-            <img src="images/cake.jpg" alt="Chocolate Celebration Cake">
+            <img
+                src="photo/celebrations%20cakes.jpeg"
+                alt="Beautiful Celebration Cake">
 
             <h3>Celebration Cakes</h3>
 
@@ -137,216 +131,186 @@
             <button onclick="orderProduct('Celebration Cakes')">
                 Enquire Now
             </button>
-
         </div>
 
 
-        <!-- PRODUCT 2 -->
+        <!-- 2. CUPCAKES -->
 
         <div class="card">
+            <img
+                src="photo/cupcake%20corner.jpeg"
+                alt="Beautifully Decorated Cupcakes">
 
-            <img src="images/cupcakes.jpg" alt="Freshly Baked Cupcakes">
-
-            <h3>Delicious Cupcakes</h3>
+            <h3>Cupcake Corner</h3>
 
             <p>
-                Soft and fluffy cupcakes topped with
-                creamy frosting and delicious flavours.
+                Chocolate, vanilla, strawberry and beautifully
+                decorated cupcakes.
             </p>
 
-            <button onclick="orderProduct('Cupcakes')">
+            <button onclick="orderProduct('Cupcake Corner')">
                 Enquire Now
             </button>
-
         </div>
 
 
-        <!-- PRODUCT 3 -->
+        <!-- 3. COOKIES -->
 
         <div class="card">
+            <img
+                src="photo/cookies%20and%20biscuits.jpeg"
+                alt="Assorted Cookies and Biscuits">
 
-            <img src="images/cookies.jpg" alt="Homemade Cookies">
-
-            <h3>Homemade Cookies</h3>
+            <h3>Cookies &amp; Biscuits</h3>
 
             <p>
-                Golden, crunchy and irresistible cookies
-                baked to bring a smile to your face.
+                Chocolate chip cookies, butter cookies
+                and assorted biscuits.
             </p>
 
-            <button onclick="orderProduct('Homemade Cookies')">
+            <button onclick="orderProduct('Cookies & Biscuits')">
                 Enquire Now
             </button>
-
         </div>
 
 
-        <!-- PRODUCT 4 -->
+        <!-- 4. PASTRIES -->
 
         <div class="card">
+            <img
+                src="photo/freshly%20baked%20pastries.jpeg"
+                alt="Freshly Baked Pastries">
 
-            <img src="images/pastries.jpg" alt="Fresh Bakery Pastries">
-
-            <h3>Fresh Pastries</h3>
+            <h3>Freshly Baked Pastries</h3>
 
             <p>
-                Delightful pastries with soft layers,
-                creamy fillings and wonderful flavours.
+                Chocolate pastries, pineapple pastries,
+                cream rolls and more.
             </p>
 
-            <button onclick="orderProduct('Fresh Pastries')">
+            <button onclick="orderProduct('Freshly Baked Pastries')">
                 Enquire Now
             </button>
-
         </div>
 
 
-        <!-- PRODUCT 5 -->
+        <!-- 5. BROWNIES -->
 
         <div class="card">
+            <img
+                src="photo/brownies%20and%20treats.jpeg"
+                alt="Chocolate Brownies and Treats">
 
-            <img src="images/brownies.jpg" alt="Chocolate Brownies">
-
-            <h3>Chocolate Brownies</h3>
+            <h3>Brownies &amp; Treats</h3>
 
             <p>
-                Rich, fudgy and chocolate-filled brownies
-                made for every chocolate lover.
+                Fudgy brownies, chocolate bars
+                and delicious dessert bites.
             </p>
 
-            <button onclick="orderProduct('Chocolate Brownies')">
+            <button onclick="orderProduct('Brownies & Treats')">
                 Enquire Now
             </button>
-
         </div>
 
 
-        <!-- PRODUCT 6 -->
+        <!-- 6. DONUTS -->
 
         <div class="card">
+            <img
+                src="photo/donuts%20delights.jpeg"
+                alt="Assorted Delicious Donuts">
 
-            <img src="images/donuts.jpg" alt="Freshly Made Donuts">
-
-            <h3>Sweet Donuts</h3>
+            <h3>Donut Delights</h3>
 
             <p>
-                Soft and delicious donuts with delightful
-                toppings and sweet flavours.
+                Chocolate-glazed, sprinkled,
+                strawberry and classic donuts.
             </p>
 
-            <button onclick="orderProduct('Sweet Donuts')">
+            <button onclick="orderProduct('Donut Delights')">
                 Enquire Now
             </button>
-
         </div>
-
 
     </div>
 
 </section>
 
 
-<!-- WHY CHOOSE US SECTION -->
+<!-- WHY CHOOSE US -->
 
-<section class="why-us" id="why-us">
+<section class="why-us">
 
     <div class="section-heading">
 
-        <span class="hero-tag">
-            WHY CHOOSE US?
-        </span>
+        <span class="hero-tag">WHY CHOOSE US?</span>
 
-        <h2>
-            Freshly Baked, Carefully Made.
-        </h2>
+        <h2>Freshly Baked, Carefully Made.</h2>
 
         <p>
-            We believe that every delicious treat should
-            bring happiness, comfort and unforgettable memories.
+            Every delicious treat should bring happiness,
+            comfort and unforgettable memories.
         </p>
 
     </div>
 
-
     <div class="why-grid">
 
-
         <div class="why-card">
-
             <div class="why-icon">🥐</div>
-
             <h3>Made with Care</h3>
-
             <p>
                 Every creation is prepared with attention
                 to detail and a passion for baking.
             </p>
-
         </div>
 
-
         <div class="why-card">
-
             <div class="why-icon">🎂</div>
-
             <h3>Custom Creations</h3>
-
             <p>
                 Personalized cakes and desserts designed
-                according to your special occasions.
+                for your special occasions.
             </p>
-
         </div>
 
-
         <div class="why-card">
-
             <div class="why-icon">❤️</div>
-
             <h3>Made for Happiness</h3>
-
             <p>
                 From everyday treats to special celebrations,
                 we make every moment a little sweeter.
             </p>
-
         </div>
-
 
     </div>
 
 </section>
 
 
-<!-- CUSTOM ORDER SECTION -->
+<!-- CUSTOM ORDERS -->
 
 <section class="custom-order" id="custom-order">
 
     <div class="custom-order-content">
 
-        <span class="hero-tag">
-            SOMETHING SPECIAL?
-        </span>
+        <span class="hero-tag">SOMETHING SPECIAL?</span>
 
-        <h2>
-            Your Celebration, Our Creation.
-        </h2>
+        <h2>Your Celebration, Our Creation.</h2>
 
         <p>
             Have a special cake or dessert in mind?
 
-            Share your favourite flavours, preferred designs,
-            themes and requirements with us.
+            Share your favourite flavours, preferred designs
+            and requirements with us.
 
             Whether it is a birthday, anniversary or any
             special occasion, we would love to make it sweeter.
         </p>
 
-        <a href="#contact"
-           class="custom-order-btn">
-
+        <a href="#contact" class="custom-order-btn">
             Request a Custom Order
-
         </a>
 
     </div>
@@ -354,122 +318,76 @@
 </section>
 
 
-<!-- FAQ SECTION -->
+<!-- FAQ -->
 
 <section class="faq" id="faq">
 
     <div class="section-heading">
-
-        <span class="hero-tag">
-            FAQ
-        </span>
-
-        <h2>
-            Frequently Asked Questions
-        </h2>
-
+        <span class="hero-tag">FAQ</span>
+        <h2>Frequently Asked Questions</h2>
         <p>
             Here are some answers to help you
             before placing your order.
         </p>
-
     </div>
-
 
     <div class="faq-container">
 
-
         <details class="faq-item">
-
-            <summary>
-                Do you accept customized cake orders?
-            </summary>
-
+            <summary>Do you accept customized cake orders?</summary>
             <p>
                 Yes! We accept enquiries for customized cakes
                 for birthdays, anniversaries and special occasions.
             </p>
-
         </details>
 
-
         <details class="faq-item">
-
-            <summary>
-                How can I know the prices?
-            </summary>
-
+            <summary>How can I know the prices?</summary>
             <p>
                 Prices depend on the product, size, flavour
-                and customization requirements.
-                Contact us for pricing details.
+                and customization requirements. Contact us
+                for pricing details.
             </p>
-
         </details>
 
-
         <details class="faq-item">
-
-            <summary>
-                How early should I place an order?
-            </summary>
-
+            <summary>How early should I place an order?</summary>
             <p>
-                Order timelines depend on the product and
-                customization. We recommend contacting us
-                in advance to confirm availability.
+                We recommend contacting us in advance
+                to confirm availability and order timelines.
             </p>
-
         </details>
 
-
         <details class="faq-item">
-
-            <summary>
-                Can I choose my preferred flavour and design?
-            </summary>
-
+            <summary>Can I choose my preferred flavour and design?</summary>
             <p>
-                Absolutely! You can share your preferred
-                flavours, themes and design ideas when
-                requesting a custom order.
+                Absolutely! Share your preferred flavours,
+                themes and design ideas with us.
             </p>
-
         </details>
 
-
         <details class="faq-item">
-
-            <summary>
-                Do you provide home delivery?
-            </summary>
-
+            <summary>Do you provide home delivery?</summary>
             <p>
-                Please contact us to check delivery availability
+                Contact us to check delivery availability
                 and service areas.
             </p>
-
         </details>
-
 
     </div>
 
 </section>
 
 
-<!-- CONTACT SECTION -->
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
 
     <div class="section-heading">
 
-        <span class="hero-tag">
-            GET IN TOUCH
-        </span>
+        <span class="hero-tag">GET IN TOUCH</span>
 
-        <h2>
-            Let's Make Life Sweeter!
-        </h2>
+        <h2>Let's Make Life Sweeter!</h2>
 
         <p>
             Have a question or want to place an order?
@@ -478,54 +396,29 @@
 
     </div>
 
-
     <div class="contact-grid">
 
-
-        <!-- WHATSAPP -->
-
         <div class="contact-card">
-
             <div class="contact-icon">💬</div>
-
             <h3>WhatsApp</h3>
+            <p>Quick enquiries and orders.</p>
 
-            <p>
-                Quick enquiries and orders.
-            </p>
-
-            <a href="#"
-               onclick="openWhatsApp(); return false;"
-               class="contact-btn">
-
+            <a href="#" onclick="openWhatsApp(); return false;"
+                class="contact-btn">
                 Chat on WhatsApp
-
             </a>
-
         </div>
 
-
-        <!-- EMAIL -->
-
         <div class="contact-card">
-
             <div class="contact-icon">📧</div>
-
             <h3>Email</h3>
-
-            <p>
-                For detailed enquiries.
-            </p>
+            <p>For detailed enquiries.</p>
 
             <a href="mailto:YOUR-EMAIL@example.com"
-               class="contact-btn">
-
+                class="contact-btn">
                 Send an Email
-
             </a>
-
         </div>
-
 
     </div>
 
@@ -535,9 +428,7 @@
 <!-- FOOTER -->
 
 <footer>
-
     © 2026 The Baker's Shop | Freshly Baked with Love
-
 </footer>
 
 
@@ -545,15 +436,18 @@
 
 <script>
 
-    // Replace with the actual bakery WhatsApp number.
-    // Include country code without + or spaces.
+    // ADD YOUR REAL WHATSAPP NUMBER HERE
+    // Example: 919876543210
 
     const WHATSAPP_NUMBER = "91XXXXXXXXXX";
 
 
-    // PRODUCT ENQUIRY
-
     function orderProduct(product) {
+
+        if (WHATSAPP_NUMBER.includes("X")) {
+            alert("Please add your WhatsApp number first.");
+            return;
+        }
 
         const message =
             "Hello The Baker's Shop! I am interested in " +
@@ -571,9 +465,12 @@
     }
 
 
-    // WHATSAPP CONTACT
-
     function openWhatsApp() {
+
+        if (WHATSAPP_NUMBER.includes("X")) {
+            alert("Please add your WhatsApp number first.");
+            return;
+        }
 
         window.open(
             "https://wa.me/" + WHATSAPP_NUMBER,
