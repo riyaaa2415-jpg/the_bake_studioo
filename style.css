@@ -1,6 +1,7 @@
-/* =====================================
-   THE BAKE STUDIO - STYLE.CSS
-   ===================================== */
+/* =========================================
+   THE BAKER'S SHOP
+   Premium Bakery Website
+   ========================================= */
 
 
 /* RESET */
@@ -13,6 +14,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 90px;
 }
 
 body {
@@ -20,6 +22,11 @@ body {
     background-color: #FBF6EF;
     color: #49352A;
     line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    display: block;
 }
 
 
@@ -33,15 +40,15 @@ body {
 */
 
 
-/* NAVIGATION BAR */
+/* NAVIGATION */
 
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 8%;
+    padding: 15px 8%;
     background: #FFFDF9;
-    box-shadow: 0 4px 15px rgba(73, 53, 42, 0.07);
+    box-shadow: 0 4px 18px rgba(73, 53, 42, 0.08);
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -50,17 +57,19 @@ nav {
 .logo {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
+    text-decoration: none;
     font-family: 'Playfair Display', serif;
-    font-size: 25px;
-    font-weight: 600;
+    font-size: 24px;
+    font-weight: 700;
     color: #49352A;
 }
 
 .logo img {
     width: 48px;
-    height: 42px;
+    height: 48px;
     object-fit: contain;
+    border-radius: 50%;
 }
 
 .logo span {
@@ -70,17 +79,18 @@ nav {
 nav ul {
     list-style: none;
     display: flex;
-    gap: 25px;
+    gap: 28px;
 }
 
 nav a {
     text-decoration: none;
     color: #49352A;
     font-weight: 500;
-    transition: 0.3s;
+    font-size: 14px;
+    transition: color 0.3s ease;
 }
 
-nav a:hover {
+nav ul a:hover {
     color: #B77B45;
 }
 
@@ -89,13 +99,13 @@ nav a:hover {
 
 .hero {
     text-align: center;
-    padding: 125px 20px;
+    padding: 135px 20px;
     background:
         linear-gradient(
-            rgba(251, 246, 239, 0.82),
-            rgba(251, 246, 239, 0.90)
+            rgba(251, 246, 239, 0.78),
+            rgba(251, 246, 239, 0.88)
         ),
-        url('images/hero.jpg');
+        url('photo/celebrations%20cakes.jpeg');
 
     background-size: cover;
     background-position: center;
@@ -117,9 +127,9 @@ nav a:hover {
 
 .hero h1 {
     font-family: 'Playfair Display', serif;
-    font-size: 52px;
+    font-size: 55px;
     color: #49352A;
-    margin-bottom: 18px;
+    margin-bottom: 20px;
     line-height: 1.2;
 }
 
@@ -127,27 +137,28 @@ nav a:hover {
     font-size: 16px;
     color: #756052;
     max-width: 750px;
-    margin: 0 auto 28px;
+    margin: 0 auto 30px;
 }
+
+
+/* HERO BUTTONS */
 
 .hero-buttons {
     display: flex;
     justify-content: center;
-    gap: 12px;
+    gap: 15px;
     flex-wrap: wrap;
 }
-
-
-/* BUTTONS */
 
 .btn {
     background: #A96F43;
     color: white;
-    padding: 12px 28px;
+    padding: 13px 30px;
     border-radius: 30px;
     text-decoration: none;
     display: inline-block;
     transition: 0.3s ease;
+    font-size: 14px;
 }
 
 .btn:hover {
@@ -168,10 +179,36 @@ nav a:hover {
 }
 
 
+/* SECTION HEADINGS */
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.section-heading .hero-tag {
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #49352A;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: #756052;
+    font-size: 15px;
+}
+
+
 /* ABOUT SECTION */
 
 .about {
-    padding: 85px 8%;
+    padding: 90px 8%;
     text-align: center;
     max-width: 1100px;
     margin: auto;
@@ -179,9 +216,9 @@ nav a:hover {
 
 .about h2 {
     font-family: 'Playfair Display', serif;
-    font-size: 36px;
+    font-size: 38px;
     color: #49352A;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
 }
 
 .about p {
@@ -189,28 +226,21 @@ nav a:hover {
     font-size: 16px;
     max-width: 950px;
     margin: auto;
+    line-height: 2;
 }
 
 
 /* PRODUCTS SECTION */
 
 .products {
-    padding: 85px 8%;
+    padding: 90px 8%;
     background: #F5EBDD;
-}
-
-.products h2 {
-    text-align: center;
-    font-family: 'Playfair Display', serif;
-    font-size: 36px;
-    color: #49352A;
-    margin-bottom: 50px;
 }
 
 .product-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
+    gap: 30px;
     max-width: 1200px;
     margin: auto;
 }
@@ -220,53 +250,59 @@ nav a:hover {
 
 .card {
     background: #FFFDF9;
-    padding: 20px;
-    border-radius: 18px;
+    padding: 18px;
+    border-radius: 20px;
     box-shadow: 0 8px 25px rgba(73, 53, 42, 0.07);
     text-align: center;
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
     display: flex;
     flex-direction: column;
+    overflow: hidden;
 }
 
 .card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 14px 30px rgba(73, 53, 42, 0.13);
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(73, 53, 42, 0.14);
 }
 
 .card img {
     width: 100%;
-    height: 210px;
+    height: 230px;
     object-fit: cover;
-    border-radius: 13px;
-    margin-bottom: 18px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    transition: transform 0.4s ease;
+}
+
+.card:hover img {
+    transform: scale(1.025);
 }
 
 .card h3 {
     color: #49352A;
     font-family: 'Playfair Display', serif;
-    font-size: 21px;
-    margin-bottom: 10px;
+    font-size: 22px;
+    margin-bottom: 12px;
 }
 
 .card p {
     color: #756052;
     font-size: 14px;
-    margin-bottom: 18px;
+    margin-bottom: 22px;
 }
 
 .card button {
     background: #D4A373;
     color: #49352A;
     border: none;
-    padding: 11px 25px;
-    border-radius: 25px;
+    padding: 12px 26px;
+    border-radius: 30px;
     cursor: pointer;
     font-family: 'Poppins', sans-serif;
     font-size: 14px;
-    transition: 0.3s;
-
+    font-weight: 500;
+    transition: 0.3s ease;
     margin-top: auto;
     align-self: center;
 }
@@ -280,63 +316,41 @@ nav a:hover {
 /* WHY CHOOSE US */
 
 .why-us {
-    padding: 85px 8%;
+    padding: 90px 8%;
     text-align: center;
-}
-
-.section-heading {
-    max-width: 750px;
-    margin: 0 auto 45px;
-}
-
-.section-heading .hero-tag {
-    display: inline-block;
-    margin-bottom: 12px;
-}
-
-.section-heading h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 36px;
-    color: #49352A;
-    margin-bottom: 12px;
-}
-
-.section-heading p {
-    color: #756052;
-    font-size: 15px;
 }
 
 .why-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    gap: 28px;
     max-width: 1100px;
     margin: auto;
 }
 
 .why-card {
     background: #FFFDF9;
-    padding: 35px 25px;
-    border-radius: 18px;
+    padding: 40px 25px;
+    border-radius: 20px;
     box-shadow: 0 8px 25px rgba(73, 53, 42, 0.07);
     transition: 0.3s ease;
 }
 
 .why-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 12px 30px rgba(73, 53, 42, 0.12);
+    transform: translateY(-7px);
+    box-shadow: 0 14px 30px rgba(73, 53, 42, 0.12);
 }
 
 .why-icon {
-    font-size: 34px;
-    margin-bottom: 15px;
+    font-size: 38px;
+    margin-bottom: 18px;
 }
 
 .why-card h3 {
     color: #49352A;
     font-family: 'Playfair Display', serif;
-    font-size: 21px;
-    margin-bottom: 10px;
+    font-size: 22px;
+    margin-bottom: 12px;
 }
 
 .why-card p {
@@ -348,7 +362,7 @@ nav a:hover {
 /* CUSTOM ORDER SECTION */
 
 .custom-order {
-    padding: 85px 8%;
+    padding: 90px 8%;
     text-align: center;
     background: #F5EBDD;
 }
@@ -357,30 +371,30 @@ nav a:hover {
     max-width: 850px;
     margin: auto;
     background: #FFFDF9;
-    padding: 55px 40px;
-    border-radius: 22px;
+    padding: 60px 40px;
+    border-radius: 25px;
     box-shadow: 0 8px 25px rgba(73, 53, 42, 0.07);
 }
 
 .custom-order-content h2 {
     font-family: 'Playfair Display', serif;
-    font-size: 36px;
+    font-size: 38px;
     color: #49352A;
-    margin: 12px 0 15px;
+    margin: 12px 0 18px;
 }
 
 .custom-order-content p {
     color: #756052;
     font-size: 15px;
     max-width: 650px;
-    margin: 0 auto 28px;
+    margin: 0 auto 30px;
 }
 
 .custom-order-btn {
     display: inline-block;
     background: #A96F43;
-    color: #ffffff;
-    padding: 12px 28px;
+    color: white;
+    padding: 13px 30px;
     border-radius: 30px;
     text-decoration: none;
     transition: 0.3s ease;
@@ -396,7 +410,7 @@ nav a:hover {
 /* FAQ SECTION */
 
 .faq {
-    padding: 85px 8%;
+    padding: 90px 8%;
     text-align: center;
 }
 
@@ -408,10 +422,15 @@ nav a:hover {
 
 .faq-item {
     background: #FFFDF9;
-    margin-bottom: 15px;
-    padding: 20px 25px;
+    margin-bottom: 16px;
+    padding: 22px 25px;
     border-radius: 15px;
     box-shadow: 0 6px 20px rgba(73, 53, 42, 0.06);
+    transition: 0.3s ease;
+}
+
+.faq-item:hover {
+    box-shadow: 0 10px 25px rgba(73, 53, 42, 0.10);
 }
 
 .faq-item summary {
@@ -421,7 +440,7 @@ nav a:hover {
     color: #49352A;
     list-style: none;
     position: relative;
-    padding-right: 30px;
+    padding-right: 35px;
 }
 
 .faq-item summary::-webkit-details-marker {
@@ -450,59 +469,58 @@ nav a:hover {
 /* CONTACT SECTION */
 
 .contact {
-    padding: 85px 8%;
+    padding: 90px 8%;
     text-align: center;
     background: #F5EBDD;
 }
 
 .contact-grid {
     display: grid;
-    grid-template-columns: repeat(2, 300px);
+    grid-template-columns: repeat(2, minmax(0, 300px));
     justify-content: center;
-    gap: 25px;
+    gap: 28px;
     margin: 40px auto 0;
 }
 
 .contact-card {
     background: #FFFDF9;
-    padding: 30px 20px;
-    border-radius: 18px;
+    padding: 35px 25px;
+    border-radius: 20px;
     box-shadow: 0 8px 25px rgba(73, 53, 42, 0.07);
     transition: 0.3s ease;
-
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
 .contact-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 12px 30px rgba(73, 53, 42, 0.12);
+    transform: translateY(-7px);
+    box-shadow: 0 14px 30px rgba(73, 53, 42, 0.12);
 }
 
 .contact-icon {
-    font-size: 30px;
-    margin-bottom: 12px;
+    font-size: 34px;
+    margin-bottom: 15px;
 }
 
 .contact-card h3 {
     color: #49352A;
     font-family: 'Playfair Display', serif;
-    font-size: 21px;
-    margin-bottom: 8px;
+    font-size: 22px;
+    margin-bottom: 10px;
 }
 
 .contact-card p {
     color: #756052;
     font-size: 14px;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
 }
 
 .contact-btn {
     display: inline-block;
     background: #A96F43;
-    color: #ffffff;
-    padding: 10px 22px;
+    color: white;
+    padding: 11px 25px;
     border-radius: 25px;
     text-decoration: none;
     transition: 0.3s ease;
@@ -519,7 +537,7 @@ nav a:hover {
 
 footer {
     text-align: center;
-    padding: 25px;
+    padding: 28px 15px;
     background: #49352A;
     color: #FFFDF9;
     font-size: 14px;
@@ -530,11 +548,20 @@ footer {
 
 @media (max-width: 992px) {
 
+    nav {
+        padding: 15px 5%;
+    }
+
     .product-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .hero h1 {
+        font-size: 46px;
+    }
+
 }
+
 
 @media (max-width: 768px) {
 
@@ -545,7 +572,7 @@ footer {
     }
 
     nav ul {
-        gap: 16px;
+        gap: 18px;
         flex-wrap: wrap;
         justify-content: center;
     }
@@ -554,12 +581,16 @@ footer {
         font-size: 22px;
     }
 
+    .logo span {
+        font-size: 21px;
+    }
+
     .hero {
-        padding: 85px 20px;
+        padding: 90px 20px;
     }
 
     .hero h1 {
-        font-size: 36px;
+        font-size: 37px;
     }
 
     .hero p {
@@ -571,56 +602,82 @@ footer {
     .why-us,
     .faq,
     .contact {
-        padding: 60px 6%;
+        padding: 65px 6%;
     }
 
-    .products h2,
+    .products .section-heading h2,
     .about h2,
     .section-heading h2 {
-        font-size: 30px;
+        font-size: 31px;
     }
 
     .product-grid {
         grid-template-columns: 1fr;
-        max-width: 420px;
+        max-width: 430px;
         margin: auto;
+    }
+
+    .card img {
+        height: 240px;
     }
 
     .why-grid {
         grid-template-columns: 1fr;
+        max-width: 430px;
     }
 
     .custom-order {
-        padding: 60px 6%;
+        padding: 65px 6%;
     }
 
     .custom-order-content {
-        padding: 40px 22px;
+        padding: 45px 22px;
     }
 
     .custom-order-content h2 {
-        font-size: 29px;
+        font-size: 30px;
     }
 
     .contact-grid {
         grid-template-columns: 1fr;
-        max-width: 320px;
+        max-width: 350px;
     }
 
 }
 
+
 @media (max-width: 380px) {
 
     nav ul {
-        gap: 11px;
+        gap: 12px;
     }
 
     nav a {
-        font-size: 13px;
+        font-size: 12px;
     }
 
     .hero h1 {
         font-size: 31px;
     }
 
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 240px;
+    }
+
+}
+
+
+/* ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #D4A373;
+    outline-offset: 4px;
 }
